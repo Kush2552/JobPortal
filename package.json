@@ -1,0 +1,25 @@
+{
+  "name": "jobportal",
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "prisma skills sync || exit 0"
+  },
+  "dependencies": {
+    "@nestjs/config": "^12.1.1",
+    "@prisma/client": "^7.10.1",
+    "cookie-parser": "^1.4.7"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "prisma": "^7.10.1"
+  }
+}

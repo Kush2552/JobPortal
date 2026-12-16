@@ -32,3 +32,9 @@ storage/resumes/*
 npm-debug.log*
 .DS_Store
 Thumbs.db   
+
+# AI coding assistant configs
+.agents/
+.claude/
+.cursor/
+.devin/
